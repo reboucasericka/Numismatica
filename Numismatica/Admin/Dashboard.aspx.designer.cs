@@ -15,48 +15,129 @@ namespace Numismatica.Admin
 	{
 
 		/// <summary>
-		/// lblTotalUtilizadores control.
+		/// lblMensagem control.
 		/// </summary>
 		/// <remarks>
 		/// Auto-generated field.
 		/// To modify move field declaration from designer file to code-behind file.
 		/// </remarks>
-		protected global::System.Web.UI.WebControls.Label lblTotalUtilizadores;
+		protected global::System.Web.UI.WebControls.Label lblMensagem;
 
 		/// <summary>
-		/// lblTotalComColecao control.
+		/// rptMoedas control.
 		/// </summary>
 		/// <remarks>
 		/// Auto-generated field.
 		/// To modify move field declaration from designer file to code-behind file.
 		/// </remarks>
-		protected global::System.Web.UI.WebControls.Label lblTotalComColecao;
+		protected global::System.Web.UI.WebControls.Repeater rptMoedas;
 
 		/// <summary>
-		/// lblMediaMoedas control.
+		/// fuImagem control.
 		/// </summary>
 		/// <remarks>
 		/// Auto-generated field.
 		/// To modify move field declaration from designer file to code-behind file.
 		/// </remarks>
-		protected global::System.Web.UI.WebControls.Label lblMediaMoedas;
+		protected global::System.Web.UI.WebControls.FileUpload fuImagem;
 
 		/// <summary>
-		/// lblTopUtilizador control.
+		/// txtTitulo control.
 		/// </summary>
 		/// <remarks>
 		/// Auto-generated field.
 		/// To modify move field declaration from designer file to code-behind file.
 		/// </remarks>
-		protected global::System.Web.UI.WebControls.Label lblTopUtilizador;
+		protected global::System.Web.UI.WebControls.TextBox txtTitulo;
 
 		/// <summary>
-		/// gvTopMoedas control.
+		/// txtDescricao control.
 		/// </summary>
 		/// <remarks>
 		/// Auto-generated field.
 		/// To modify move field declaration from designer file to code-behind file.
 		/// </remarks>
-		protected global::System.Web.UI.WebControls.GridView gvTopMoedas;
+		protected global::System.Web.UI.WebControls.TextBox txtDescricao;
+
+		/// <summary>
+		/// txtValorCunho control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtValorCunho;
+
+		/// <summary>
+		/// txtValorAtual control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtValorAtual;
+
+		/// <summary>
+		/// btnAdicionar control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.Button btnAdicionar;
+
+		/// <summary>
+		/// hfEditarId control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.HiddenField hfEditarId;
+
+		/// <summary>
+		/// txtEditarTitulo control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtEditarTitulo;
+
+		/// <summary>
+		/// txtEditarDescricao control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtEditarDescricao;
+
+		/// <summary>
+		/// txtEditarValorCunho control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtEditarValorCunho;
+
+		/// <summary>
+		/// txtEditarValorAtual control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.TextBox txtEditarValorAtual;
+
+		/// <summary>
+		/// btnSalvarEdicao control.
+		/// </summary>
+		/// <remarks>
+		/// Auto-generated field.
+		/// To modify move field declaration from designer file to code-behind file.
+		/// </remarks>
+		protected global::System.Web.UI.WebControls.Button btnSalvarEdicao;
 	}
 }
